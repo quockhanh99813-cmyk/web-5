@@ -1,0 +1,132 @@
+﻿[
+  {
+    "id": 1,
+    "brand": "Suzuki",
+    "tenXe": "Burgman 125cc",
+    "loaiXe": "Xe Tay Ga",
+    "giaBan": 48600000,
+    "discountPrice": 38600000,
+    "dungTich": "125cc",
+    "tieuHao": "1.96L/100km",
+    "cc": 125,
+    "anh": "assets/xe/20260201_093508_c1847cffb4182b55.jfif",
+    "gallery": [
+      "assets/xe/20260201_093508_c1847cffb4182b55.jfif",
+      "assets/xe/20260201_091249_901d1197.jfif"
+    ],
+    "colors": [
+      {"name": "Đen mờ", "code": "#1a1a1a", "img": "assets/xe/20260201_093508_c1847cffb4182b55.jfif"},
+      {"name": "Bạc", "code": "#c0c0c0", "img": "assets/xe/20260201_091249_901d1197.jfif"}
+    ],
+    "specs": {
+      "Loại động cơ": "4 thì, 1 xy-lanh, làm mát bằng không khí",
+      "Công suất tối đa": "6.4 kW / 6,750 vòng/phút",
+      "Mô-men cực đại": "10.0 Nm / 5,500 vòng/phút",
+      "Hệ thống truyền động": "Vô cấp CVT",
+      "Dung tích bình xăng": "5.5 Lít",
+      "Trọng lượng": "110 kg"
+    },
+    "badge": "Mới 2026",
+    "description": "Xe tay ga nam tính mang phong cách Maxi-scooter đường trường, tư thế ngồi thoải mái, mạnh mẽ và phù hợp cho hành trình dài lẫn di chuyển đô thị.",
+    "features": ["Đèn LED hiện đại", "Cốp rộng 21.5L", "Cổng sạc USB tiện lợi", "Màn hình kỹ thuật số"],
+    "warranty": "3 năm / 30.000 km",
+    "financing": "0% trong 6 tháng"
+  },
+  {
+    "id": 2,
+    "brand": "Honda",
+    "tenXe": "ADV350",
+    "loaiXe": "Xe Tay Ga",
+    "giaBan": 165990000,
+    "discountPrice": 166000000,
+    "dungTich": "330cc",
+    "tieuHao": "3.68L/100km",
+    "cc": 350,
+    "anh": "assets/xe/20260201_093549_573da38df27c0a84.jfif",
+    "gallery": [
+      "assets/xe/20260201_093549_573da38df27c0a84.jfif",
+      "assets/xe/20260201_093705_a5214f2a3b2bb757.jfif"
+    ],
+    "colors": [
+      {"name": "Đỏ Đô", "code": "#8b0000", "img": "assets/xe/20260201_093549_573da38df27c0a84.jfif"},
+      {"name": "Xám Xi Măng", "code": "#708090", "img": "assets/xe/20260201_093705_a5214f2a3b2bb757.jfif"}
+    ],
+    "specs": {
+      "Loại động cơ": "eSP+, 1 xy-lanh, làm mát bằng chất lỏng",
+      "Công suất tối đa": "21.5 kW / 7,500 vòng/phút",
+      "Mô-men cực đại": "31.5 Nm / 5,250 vòng/phút",
+      "Phanh": "ABS 2 kênh",
+      "Lốp": "Lốp gai đa địa hình",
+      "Tiện ích": "Khóa thông minh Smartkey"
+    },
+    "badge": "Adventure",
+    "description": "ADV350 – Honda | Xe phân khối lớn adventure scooter cao cấp, kết hợp sự tiện nghi của tay ga và khả năng chinh phục mọi cung đường.",
+    "features": ["Giảm xóc Showa", "Kính chắn gió tùy chỉnh", "Hệ thống HSTC", "Cốp xe cực lớn"],
+    "warranty": "3 năm / 30.000 km",
+    "financing": "Trả góp linh hoạt"
+  },
+  {
+    "id": 3,
+    "brand": "Honda",
+    "tenXe": "Vision Cổ Điển 2024",
+    "loaiXe": "Xe Tay Ga",
+    "giaBan": 36612000,
+    "discountPrice": 39500000,
+    "dungTich": "110cc",
+    "tieuHao": "1.85L/100km",
+    "cc": 110,
+    "anh": "assets/xe/20260201_093705_a5214f2a3b2bb757.jfif",
+    "gallery": [
+      "assets/xe/20260201_093705_a5214f2a3b2bb757.jfif",
+      "assets/xe/20260201_091249_901d1197.jfif"
+    ],
+    "colors": [
+      {"name": "Xanh Cổ Điển", "code": "#4682b4", "img": "assets/xe/20260201_093705_a5214f2a3b2bb757.jfif"},
+      {"name": "Trắng", "code": "#ffffff", "img": "assets/xe/20260201_091249_901d1197.jfif"}
+    ],
+    "specs": {
+      "Loại động cơ": "eSP, 4 thì, làm mát bằng không khí",
+      "Công suất tối đa": "6.59 kW / 7,500 vòng/phút",
+      "Hệ thống": "Ngắt động cơ tạm thời (Idling Stop)",
+      "Trọng lượng": "95 kg",
+      "Dung tích bình xăng": "4.9 Lít"
+    },
+    "badge": "Mới 2026",
+    "description": "Vision Cổ Điển 2024 – Honda | Phiên bản retro thanh lịch, tone màu đặc biệt và động cơ eSP 110cc tiết kiệm nhiên liệu.",
+    "features": ["Động cơ eSP 110cc", "Kiểu dáng retro thanh lịch", "Khóa Smartkey", "Bảo hành 3 năm"],
+    "warranty": "3 năm / 30.000 km",
+    "financing": "0% trong 6 tháng"
+  },
+  {
+    "id": 4,
+    "brand": "Honda",
+    "tenXe": "Lead 125 Fi",
+    "loaiXe": "Xe Tay Ga",
+    "giaBan": 40297000,
+    "discountPrice": 42000000,
+    "dungTich": "125cc",
+    "tieuHao": "2.16L/100km",
+    "cc": 125,
+    "anh": "assets/xe/20260201_093705_a5214f2a3b2bb757.jfif",
+    "gallery": [
+      "assets/xe/20260201_093705_a5214f2a3b2bb757.jfif",
+      "assets/xe/20260201_093549_573da38df27c0a84.jfif"
+    ],
+    "colors": [
+      {"name": "Bạc", "code": "#c0c0c0", "img": "assets/xe/20260201_093705_a5214f2a3b2bb757.jfif"},
+      {"name": "Đỏ", "code": "#8b0000", "img": "assets/xe/20260201_093549_573da38df27c0a84.jfif"}
+    ],
+    "specs": {
+      "Loại động cơ": "eSP+, 4 thì, làm mát bằng chất lỏng",
+      "Công suất tối đa": "8.22 kW / 8,500 vòng/phút",
+      "Cốp xe": "37 Lít (siêu rộng)",
+      "Tiện ích": "Cổng sạc USB & Hộc đựng đồ trước",
+      "Dung tích bình xăng": "6.0 Lít"
+    },
+    "badge": "Gia đình",
+    "description": "Lead 125 Fi – Honda | Xe tay ga gia đình với cốp siêu rộng 37 lít, thiết kế thanh lịch và động cơ eSP+ 125cc tiết kiệm xăng.",
+    "features": ["Cốp siêu rộng 37 lít", "Động cơ eSP+ 125cc", "Thiết kế thanh lịch", "Tiết kiệm nhiên liệu"],
+    "warranty": "3 năm / 30.000 km",
+    "financing": "Trả góp linh hoạt"
+  }
+]
